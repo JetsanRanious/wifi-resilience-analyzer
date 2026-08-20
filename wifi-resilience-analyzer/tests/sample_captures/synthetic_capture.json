@@ -1,0 +1,168 @@
+{
+  "captured_at": 1787232627.6509173,
+  "duration_s": 5,
+  "frames": [
+    {
+      "ts": 1787232627.6509173,
+      "subtype": "beacon",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "ff:ff:ff:ff:ff:ff",
+      "ssid": "lab-wpa2-nopmf",
+      "rsn_ie_hex": "0100000fac040100000fac040100000fac020000"
+    },
+    {
+      "ts": 1787232627.6509173,
+      "subtype": "beacon",
+      "bssid": "AA:BB:CC:44:55:66",
+      "src": "AA:BB:CC:44:55:66",
+      "dst": "ff:ff:ff:ff:ff:ff",
+      "ssid": "lab-wpa3-pmf",
+      "rsn_ie_hex": "0100000fac040100000fac040100000fac08c000"
+    },
+    {
+      "ts": 1787232627.6509173,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232627.8509173,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232628.0509174,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232628.2509172,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232628.4509172,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232628.6509173,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232628.8509173,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232629.0509174,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232629.2509172,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232629.4509172,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232629.6509173,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232629.8509173,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232630.0509174,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232630.2509172,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232630.4509172,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:11:22:33",
+      "src": "AA:BB:CC:11:22:33",
+      "dst": "11:22:33:44:55:66",
+      "reason_code": 7,
+      "reason_text": "Class 3 frame received from nonassociated station"
+    },
+    {
+      "ts": 1787232627.6509173,
+      "subtype": "deauth",
+      "bssid": "AA:BB:CC:44:55:66",
+      "src": "AA:BB:CC:44:55:66",
+      "dst": "11:22:33:aa:bb:cc",
+      "reason_code": 3,
+      "reason_text": "leaving"
+    }
+  ]
+}

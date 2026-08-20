@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.json
+!tests/sample_captures/*.json
+*.html
+.venv/
